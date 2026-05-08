@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "builds": [
+    { "src": "index.php", "use": "@vercel/php" },
+    { "src": "admin/*.php", "use": "@vercel/php" },
+    { "src": "api/*.php", "use": "@vercel/php" }
+  ],
+  "routes": [
+    { "src": "/admin/(.*)", "dest": "/admin/$1.php" },
+    { "src": "/api/(.*)", "dest": "/api/$1.php" },
+    { "src": "/", "dest": "/index.php" }
+  ]
+}

@@ -1,0 +1,31 @@
+# Ignore node app artifacts
+node-app/
+node-app/**
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore PHP environment and local settings
+.env
+.env.local
+.env.*.local
+phpunit.xml
+phpunit.xml.dist
+
+# Ignore vendor dependencies if composer is added later
+vendor/
+
+# Ignore IDE/editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Ignore logs and temporary files
+*.log
+logs/
+.tmp/
+
+# Vercel deployment files generated locally
+.vercel/
